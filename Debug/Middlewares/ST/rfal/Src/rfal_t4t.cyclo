@@ -1,0 +1,9 @@
+../Middlewares/ST/rfal/Src/rfal_t4t.c:83:12:rfalT4TPollerComposeCAPDU	10
+../Middlewares/ST/rfal/Src/rfal_t4t.c:152:12:rfalT4TPollerParseRAPDU	5
+../Middlewares/ST/rfal/Src/rfal_t4t.c:178:12:rfalT4TPollerComposeSelectAppl	4
+../Middlewares/ST/rfal/Src/rfal_t4t.c:210:12:rfalT4TPollerComposeSelectFile	4
+../Middlewares/ST/rfal/Src/rfal_t4t.c:242:12:rfalT4TPollerComposeSelectFileV1Mapping	4
+../Middlewares/ST/rfal/Src/rfal_t4t.c:274:12:rfalT4TPollerComposeReadData	1
+../Middlewares/ST/rfal/Src/rfal_t4t.c:297:12:rfalT4TPollerComposeReadDataODO	1
+../Middlewares/ST/rfal/Src/rfal_t4t.c:328:12:rfalT4TPollerComposeWriteData	4
+../Middlewares/ST/rfal/Src/rfal_t4t.c:361:12:rfalT4TPollerComposeWriteDataODO	6

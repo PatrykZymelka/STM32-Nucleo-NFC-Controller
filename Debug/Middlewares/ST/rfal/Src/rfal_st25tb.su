@@ -1,0 +1,13 @@
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:152:13:rfalSt25tbPollerDoCollisionResolution	32	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:232:12:rfalSt25tbPollerInitialize	8	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:239:12:rfalSt25tbPollerCheckPresence	24	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:266:12:rfalSt25tbPollerInitiate	48	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:297:12:rfalSt25tbPollerPcall	40	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:321:12:rfalSt25tbPollerSlotMarker	40	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:350:12:rfalSt25tbPollerSelect	48	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:375:12:rfalSt25tbPollerGetUID	40	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:399:12:rfalSt25tbPollerCollisionResolution	32	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:450:12:rfalSt25tbPollerReadBlock	40	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:475:12:rfalSt25tbPollerWriteBlock	48	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:526:12:rfalSt25tbPollerCompletion	32	static
+../Middlewares/ST/rfal/Src/rfal_st25tb.c:539:12:rfalSt25tbPollerResetToInventory	32	static

@@ -1,0 +1,12 @@
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:159:13:rfalNfcfComputeValidSENF	64	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:240:12:rfalNfcfPollerInitialize	24	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:260:12:rfalNfcfPollerPoll	40	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:266:12:rfalNfcfPollerCheckPresence	16	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:277:12:rfalNfcfPollerStartCheckPresence	24	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:289:12:rfalNfcfPollerGetCheckPresenceStatus	8	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:296:12:rfalNfcfPollerCollisionResolution	32	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:308:12:rfalNfcfPollerStartCollisionResolution	32	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:338:12:rfalNfcfPollerGetCollisionResolutionStatus	32	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:416:12:rfalNfcfPollerCheck	136	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:504:12:rfalNfcfPollerUpdate	56	static
+../Middlewares/ST/rfal/Src/rfal_nfcf.c:604:6:rfalNfcfListenerIsT3TReq	24	static

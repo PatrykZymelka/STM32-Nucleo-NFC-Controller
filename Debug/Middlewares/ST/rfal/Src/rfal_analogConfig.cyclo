@@ -1,0 +1,9 @@
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:109:6:rfalAnalogConfigInitialize	1
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:127:6:rfalAnalogConfigIsReady	1
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:134:12:rfalAnalogConfigListWriteRaw	1
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:175:12:rfalAnalogConfigListWrite	1
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:239:12:rfalAnalogConfigListReadRaw	5
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:265:12:rfalAnalogConfigListRead	2
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:298:12:rfalSetAnalogConfig	8
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:348:10:rfalAnalogConfigGenModeID	8
+../Middlewares/ST/rfal/Src/rfal_analogConfig.c:439:28:rfalAnalogConfigSearch	7
