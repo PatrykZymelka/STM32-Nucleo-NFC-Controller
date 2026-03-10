@@ -38,7 +38,9 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
  ../Drivers/BSP/STM32L1xx_Nucleo/stm32l1xx_nucleo.h \
  ../Core/Inc/stm32l1xx_nucleo_conf.h \
  ../Drivers/BSP/STM32L1xx_Nucleo/stm32l1xx_nucleo_errno.h \
- ../X-CUBE-NFC6/App/app_x-cube-nfcx.h
+ ../Core/Inc/spi.h ../Core/Inc/main.h ../Core/Inc/gpio.h \
+ ../X-CUBE-NFC6/App/app_x-cube-nfcx.h ../Core/Inc/nrf24l01p.h \
+ ../Core/Inc/spi.h
 ../Core/Inc/main.h:
 ../Drivers/STM32L1xx_HAL_Driver/Inc/stm32l1xx_hal.h:
 ../Core/Inc/stm32l1xx_hal_conf.h:
@@ -83,4 +85,9 @@ Core/Src/main.o: ../Core/Src/main.c ../Core/Inc/main.h \
 ../Drivers/BSP/STM32L1xx_Nucleo/stm32l1xx_nucleo.h:
 ../Core/Inc/stm32l1xx_nucleo_conf.h:
 ../Drivers/BSP/STM32L1xx_Nucleo/stm32l1xx_nucleo_errno.h:
+../Core/Inc/spi.h:
+../Core/Inc/main.h:
+../Core/Inc/gpio.h:
 ../X-CUBE-NFC6/App/app_x-cube-nfcx.h:
+../Core/Inc/nrf24l01p.h:
+../Core/Inc/spi.h:

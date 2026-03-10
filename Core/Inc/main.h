@@ -59,10 +59,18 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define BSP_BUTTON_EXTI_IRQn EXTI15_10_IRQn
 #define USART_TX_Pin GPIO_PIN_2
 #define USART_TX_GPIO_Port GPIOA
 #define USART_RX_Pin GPIO_PIN_3
 #define USART_RX_GPIO_Port GPIOA
+#define SPI2_CE_Pin GPIO_PIN_1
+#define SPI2_CE_GPIO_Port GPIOB
+#define SPI2_IRQ_Pin GPIO_PIN_2
+#define SPI2_IRQ_GPIO_Port GPIOB
+#define SPI2_IRQ_EXTI_IRQn EXTI2_IRQn
+#define SPI2_CSN_Pin GPIO_PIN_11
+#define SPI2_CSN_GPIO_Port GPIOB
 #define TMS_Pin GPIO_PIN_13
 #define TMS_GPIO_Port GPIOA
 #define TCK_Pin GPIO_PIN_14

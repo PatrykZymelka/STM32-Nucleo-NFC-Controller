@@ -204,21 +204,6 @@ static void BUTTON_USER_EXTI_Callback(void)
   * @retval None
   */
 static void BUTTON_USER_GPIO_Init(void) {
-
-  /* GPIO Ports Clock Enable */
-  __HAL_RCC_GPIOC_CLK_ENABLE();
-
-  GPIO_InitTypeDef GPIO_InitStruct = {0};
-
-  /* GPIO Ports Clock Enable */
-  __HAL_RCC_GPIOC_CLK_ENABLE();
-
-  /*Configure GPIO pin : PTPIN */
-  GPIO_InitStruct.Pin = BUS_BSP_BUTTON_GPIO_PIN;
-  GPIO_InitStruct.Mode = GPIO_MODE_IT_RISING;
-  GPIO_InitStruct.Pull = GPIO_NOPULL;
-  HAL_GPIO_Init(BUS_BSP_BUTTON_GPIO_PORT, &GPIO_InitStruct);
-
 }
 
 #if (USE_BSP_COM_FEATURE > 0)

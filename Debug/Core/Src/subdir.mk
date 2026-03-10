@@ -5,7 +5,11 @@
 
 # Add inputs and outputs from these tool invocations to the build variables 
 C_SRCS += \
+../Core/Src/bsp.c \
+../Core/Src/gpio.c \
 ../Core/Src/main.c \
+../Core/Src/nrf24l01p.c \
+../Core/Src/spi.c \
 ../Core/Src/stm32l1xx_hal_msp.c \
 ../Core/Src/stm32l1xx_it.c \
 ../Core/Src/stm32l1xx_nucleo_bus.c \
@@ -14,7 +18,11 @@ C_SRCS += \
 ../Core/Src/system_stm32l1xx.c 
 
 OBJS += \
+./Core/Src/bsp.o \
+./Core/Src/gpio.o \
 ./Core/Src/main.o \
+./Core/Src/nrf24l01p.o \
+./Core/Src/spi.o \
 ./Core/Src/stm32l1xx_hal_msp.o \
 ./Core/Src/stm32l1xx_it.o \
 ./Core/Src/stm32l1xx_nucleo_bus.o \
@@ -23,7 +31,11 @@ OBJS += \
 ./Core/Src/system_stm32l1xx.o 
 
 C_DEPS += \
+./Core/Src/bsp.d \
+./Core/Src/gpio.d \
 ./Core/Src/main.d \
+./Core/Src/nrf24l01p.d \
+./Core/Src/spi.d \
 ./Core/Src/stm32l1xx_hal_msp.d \
 ./Core/Src/stm32l1xx_it.d \
 ./Core/Src/stm32l1xx_nucleo_bus.d \
@@ -39,7 +51,7 @@ Core/Src/%.o Core/Src/%.su Core/Src/%.cyclo: ../Core/Src/%.c Core/Src/subdir.mk
 clean: clean-Core-2f-Src
 
 clean-Core-2f-Src:
-	-$(RM) ./Core/Src/main.cyclo ./Core/Src/main.d ./Core/Src/main.o ./Core/Src/main.su ./Core/Src/stm32l1xx_hal_msp.cyclo ./Core/Src/stm32l1xx_hal_msp.d ./Core/Src/stm32l1xx_hal_msp.o ./Core/Src/stm32l1xx_hal_msp.su ./Core/Src/stm32l1xx_it.cyclo ./Core/Src/stm32l1xx_it.d ./Core/Src/stm32l1xx_it.o ./Core/Src/stm32l1xx_it.su ./Core/Src/stm32l1xx_nucleo_bus.cyclo ./Core/Src/stm32l1xx_nucleo_bus.d ./Core/Src/stm32l1xx_nucleo_bus.o ./Core/Src/stm32l1xx_nucleo_bus.su ./Core/Src/syscalls.cyclo ./Core/Src/syscalls.d ./Core/Src/syscalls.o ./Core/Src/syscalls.su ./Core/Src/sysmem.cyclo ./Core/Src/sysmem.d ./Core/Src/sysmem.o ./Core/Src/sysmem.su ./Core/Src/system_stm32l1xx.cyclo ./Core/Src/system_stm32l1xx.d ./Core/Src/system_stm32l1xx.o ./Core/Src/system_stm32l1xx.su
+	-$(RM) ./Core/Src/bsp.cyclo ./Core/Src/bsp.d ./Core/Src/bsp.o ./Core/Src/bsp.su ./Core/Src/gpio.cyclo ./Core/Src/gpio.d ./Core/Src/gpio.o ./Core/Src/gpio.su ./Core/Src/main.cyclo ./Core/Src/main.d ./Core/Src/main.o ./Core/Src/main.su ./Core/Src/nrf24l01p.cyclo ./Core/Src/nrf24l01p.d ./Core/Src/nrf24l01p.o ./Core/Src/nrf24l01p.su ./Core/Src/spi.cyclo ./Core/Src/spi.d ./Core/Src/spi.o ./Core/Src/spi.su ./Core/Src/stm32l1xx_hal_msp.cyclo ./Core/Src/stm32l1xx_hal_msp.d ./Core/Src/stm32l1xx_hal_msp.o ./Core/Src/stm32l1xx_hal_msp.su ./Core/Src/stm32l1xx_it.cyclo ./Core/Src/stm32l1xx_it.d ./Core/Src/stm32l1xx_it.o ./Core/Src/stm32l1xx_it.su ./Core/Src/stm32l1xx_nucleo_bus.cyclo ./Core/Src/stm32l1xx_nucleo_bus.d ./Core/Src/stm32l1xx_nucleo_bus.o ./Core/Src/stm32l1xx_nucleo_bus.su ./Core/Src/syscalls.cyclo ./Core/Src/syscalls.d ./Core/Src/syscalls.o ./Core/Src/syscalls.su ./Core/Src/sysmem.cyclo ./Core/Src/sysmem.d ./Core/Src/sysmem.o ./Core/Src/sysmem.su ./Core/Src/system_stm32l1xx.cyclo ./Core/Src/system_stm32l1xx.d ./Core/Src/system_stm32l1xx.o ./Core/Src/system_stm32l1xx.su
 
 .PHONY: clean-Core-2f-Src
 
